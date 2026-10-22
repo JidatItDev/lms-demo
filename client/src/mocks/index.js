@@ -9,7 +9,7 @@ export { getStore, setStore, mergeStore, resetStore } from './storage';
 export { DEMO_USERS } from './data/seedData';
 export { getDemoUserByRole, getDemoAuthTokens } from './handlers/auth';
 export { DASHBOARD_PATHS } from './utils';
-export { default as DemoRoleButtons } from './DemoRoleButtons';
+export { default as DemoLogin } from './DemoLogin';
 
 export function initDemoMode() {
   seedIfEmpty();

@@ -3,7 +3,7 @@ import { lazy } from 'react';
 // project-imports
 import AuthLayout from 'layout/Auth';
 import Loadable from 'components/Loadable';
-import Login3 from 'pages/auth/login3';
+import DemoLogin from 'mocks/DemoLogin';
 
 // render - login
 const AuthLogin = Loadable(lazy(() => import('pages/auth/auth1/login')));
@@ -24,11 +24,11 @@ const LoginRoutes = {
       children: [
         {
           path: '/',
-          element: <Login3 />
+          element: <DemoLogin />
         },
         {
           path: 'login',
-          element: <Login3 />
+          element: <DemoLogin />
         }
         // {
         //   path: 'register',

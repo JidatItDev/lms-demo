@@ -33,7 +33,6 @@ import {
   useSetPassword,
   useVerifyPasswordless
 } from 'api/queries/auth';
-import DemoRoleButtons from 'mocks/DemoRoleButtons';
 
 export default function Login3() {
   const theme = useTheme();
@@ -474,7 +473,6 @@ export default function Login3() {
                     Reset Your Password
                   </Typography>
                 </div>
-                <DemoRoleButtons />
               </Stack>
             </Grid>
           </Box>
